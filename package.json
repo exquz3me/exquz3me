@@ -9,8 +9,8 @@
     "test": "node --test"
   },
   "devDependencies": {
-    "@11ty/eleventy": "3.1.7",
-    "htmlparser2": "7.2.0"
+    "@11ty/eleventy": "3.2.0",
+    "htmlparser2": "12.0.0"
   },
   "packageManager": "npm@11.12.1",
   "engines": {
